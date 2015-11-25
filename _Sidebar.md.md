@@ -4,7 +4,6 @@
 * [How to Use RxJava](https://github.com/ReactiveX/RxJava/wiki/How-To-Use-RxJava)
 * [Additional Reading](https://github.com/ReactiveX/RxJava/wiki/Additional-Reading)
 * [The Observable](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/Observable)
- * [the-Observable-documentation-page-at-ReactiveX.io](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/the-Observable-documentation-page-at-ReactiveX.io)
 * Operators [(Alphabetical List)](http://reactivex.io/documentation/operators.html#alphabetical)
  * [Async](https://github.com/ReactiveX/RxJava/wiki/Async-Operators)
  * [Blocking Observable](https://github.com/ReactiveX/RxJava/wiki/Blocking-Observable-Operators)
@@ -27,3 +26,5 @@
 * [The RxJava Android Module](https://github.com/ReactiveX/RxAndroid/wiki)
 * [Reactive Streams](https://github.com/ReactiveX/RxJava/wiki/Reactive-Streams)
 * [How to Contribute](https://github.com/ReactiveX/RxJava/wiki/How-to-Contribute)
+
+ * [the-Observable-documentation-page-at-ReactiveX.io](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/the-Observable-documentation-page-at-ReactiveX.io)
