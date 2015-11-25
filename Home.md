@@ -1,10 +1,10 @@
-RxJava is a Java VM implementation of [ReactiveX (Reactive Extensions)](https://reactivex.io): a library for composing asynchronous and event-based programs by using observable sequences.
+RxJava 는 [ReactiveX (Reactive Extensions)](https://reactivex.io)을 상속한 Java VM 버전입니다.: observable을 사용하여 비동기 처리와 이벤트 기반 프로그램을 만들기 위한 라이브러리 입니다.
 
-For more information about ReactiveX, see the [Introduction to ReactiveX](http://reactivex.io/intro.html) page.
+더 많은 정보는 ReactiveX를 참고 바랍니다., [ReactiveX 소개하기](http://reactivex.io/intro.html)페이지에서 볼 수 있습니다.
 
-### RxJava is Lightweight
+### RxJava는 가볍습니다.
 
-RxJava tries to be very lightweight. It is implemented as a single JAR that is focused on just the Observable abstraction and related higher-order functions. You could implement a composable Future that is similarly unbiased, but <a href="http://doc.akka.io/docs/akka/2.2.0/java.html">Akka Futures</a> for example come tied in with an Actor library and a lot of other stuff.)
+RxJava는 경량화를 위해 노력하였습니다.. It is implemented as a single JAR that is focused on just the Observable abstraction and related higher-order functions. You could implement a composable Future that is similarly unbiased, but <a href="http://doc.akka.io/docs/akka/2.2.0/java.html">Akka Futures</a> for example come tied in with an Actor library and a lot of other stuff.)
 
 ### RxJava is a Polyglot Implementation
 
