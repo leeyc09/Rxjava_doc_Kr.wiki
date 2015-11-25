@@ -6,9 +6,9 @@ RxJava 는 [ReactiveX (Reactive Extensions)](https://reactivex.io)을 상속한 
 
 RxJava는 경량화를 위해 노력하였습니다.. It is implemented as a single JAR that is focused on just the Observable abstraction and related higher-order functions. You could implement a composable Future that is similarly unbiased, but <a href="http://doc.akka.io/docs/akka/2.2.0/java.html">Akka Futures</a> for example come tied in with an Actor library and a lot of other stuff.)
 
-### RxJava is a Polyglot Implementation
+### RxJava는 여러 언어에서 실행할 수 있습니다.
 
-RxJava supports Java 6 or higher and JVM-based languages such as [Groovy](https://github.com/ReactiveX/RxGroovy), [Clojure](https://github.com/ReactiveX/RxClojure), [JRuby](https://github.com/ReactiveX/RxJRuby), [Kotlin](https://github.com/ReactiveX/RxKotlin) and [Scala](https://github.com/ReactiveX/RxScala).
+RxJava는 Java 6 이상을 지원하고 [Groovy](https://github.com/ReactiveX/RxGroovy), [Clojure](https://github.com/ReactiveX/RxClojure), [JRuby](https://github.com/ReactiveX/RxJRuby), [Kotlin](https://github.com/ReactiveX/RxKotlin) ,[Scala](https://github.com/ReactiveX/RxScala) 같이 JVM을 기반으로 하고 있는 언어도 지원합니다.
 
 RxJava is meant for a more polyglot environment than just Java/Scala, and it is being designed to respect the idioms of each JVM-based language. (<a href="https://github.com/Netflix/RxJava/pull/304">This is something we’re still working on.</a>)
 
