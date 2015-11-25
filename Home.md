@@ -12,9 +12,9 @@ RxJava는 Java 6 이상을 지원하고 [Groovy](https://github.com/ReactiveX/Rx
 
 RxJava is meant for a more polyglot environment than just Java/Scala, and it is being designed to respect the idioms of each JVM-based language. (<a href="https://github.com/Netflix/RxJava/pull/304">This is something we’re still working on.</a>)
 
-### RxJava Libraries
+### RxJava 라이브러리들
 
-The following external libraries can work with RxJava:
+RxJava와 함께 쓸 수 있는 외부 라이브러리 :
 
 * [Hystrix](https://github.com/Netflix/Hystrix/wiki/How-To-Use#wiki-Reactive-Execution) latency and fault tolerance bulkheading library.
 * [Camel RX](http://camel.apache.org/rx.html) provides an easy way to reuse any of the [Apache Camel components, protocols, transports and data formats](http://camel.apache.org/components.html) with the RxJava API
