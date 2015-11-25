@@ -5,12 +5,8 @@ ReactiveX에서는 하나의 observer가 하나의 Observable을 구독(subscrib
 여기에 Observables 과 Observables의 변환을 묘사하는 marble 다이어그램이 있습니다. :
 
 ![](http://reactivex.io/assets/operators/legend.png)
-This page explains what the reactive pattern is and what Observables and observers are (and how observers subscribe to Observables). Other pages show how you use the variety of Observable operators to link Observables together and change their behaviors.
 
-This documentation accompanies its explanations with “marble diagrams.” Here is how marble diagrams represent Observables and transformations of Observables:
-
-
-See Also
+같이보기
 
 Single — a specialized version of an Observable that emits only a single item
 Rx Workshop: Introduction
@@ -20,8 +16,9 @@ Mastering observables (from the Couchbase Server documentation)
 Introducing the Observable by Jafar Husain (JavaScript Video Tutorial)
 Observable object (RxJS) by Dennis Stoyanov
 Turning a callback into an Rx Observable by @afterecho
-Background
-In many software programming tasks, you more or less expect that the instructions you write will execute and complete incrementally, one-at-a-time, in order as you have written them. But in ReactiveX, many instructions may execute in parallel and their results are later captured, in arbitrary order, by “observers.” Rather than calling a method, you define a mechanism for retrieving and transforming the data, in the form of an “Observable,” and then subscribe an observer to it, at which point the previously-defined mechanism fires into action with the observer standing sentry to capture and respond to its emissions whenever they are ready.
+
+#Background
+많은 소프트웨어 프로그래밍 작업에서 당신은 대략 당신이 작성하는 명령이 한번에 하나씩 작성한 순서대로 실행되고 완료될 것이라고 예상하고 작성합니다. 그러나 ReactiveX에서는 observer들에 의해 많은 명령이 임의의 순서대로 병렬로 실행되고 결과 값을 늦게 저장할 수 있습니다. 메소드를 호출하기보다 데이터를 검색하고 변환하기 위한 메커니즘을 Obserable형태로 정의하고 observer를 구독시킵니다. 사전 정의된 메커니즘의 Observable이 데이터가 준비될 때마다 내보내면 저장하고 응답하기 위해 준비된 observer의 action으로 전달합니다.
 
 An advantage of this approach is that when you have a bunch of tasks that are not dependent on each other, you can start them all at the same time rather than waiting for each one to finish before starting the next one — that way, your entire bundle of tasks only takes as long to complete as the longest task in the bundle.
 
