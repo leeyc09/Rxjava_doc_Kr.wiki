@@ -8,9 +8,9 @@ RxJava는 경량화를 위해 노력하였습니다.. It is implemented as a sin
 
 ### RxJava는 여러 언어에서 실행할 수 있습니다.
 
-RxJava는 Java 6 이상을 지원하고 [Groovy](https://github.com/ReactiveX/RxGroovy), [Clojure](https://github.com/ReactiveX/RxClojure), [JRuby](https://github.com/ReactiveX/RxJRuby), [Kotlin](https://github.com/ReactiveX/RxKotlin) ,[Scala](https://github.com/ReactiveX/RxScala) 같이 JVM을 기반으로 하고 있는 언어도 지원합니다.
+RxJava는 Java 6 이상을 지원하고 [Groovy](https://github.com/ReactiveX/RxGroovy), [Clojure](https://github.com/ReactiveX/RxClojure), [JRuby](https://github.com/ReactiveX/RxJRuby), [Kotlin](https://github.com/ReactiveX/RxKotlin) ,[Scala](https://github.com/ReactiveX/RxScala) 같이 JVM을 기반으로 하는 언어도 지원합니다.
 
-RxJava is meant for a more polyglot environment than just Java/Scala, and it is being designed to respect the idioms of each JVM-based language. (<a href="https://github.com/Netflix/RxJava/pull/304">This is something we’re still working on.</a>)
+RxJava는 Java/Scala 뿐만 아니라 JVM을 기반으로 하는 많은 언어 환경에서 각각의 특성을 존중하도록 설계되어 있음을 의미합니다.(<a href="https://github.com/Netflix/RxJava/pull/304">여기에서 작업 중인 내용을 확인 할 수 있습니다.</a>)
 
 ### RxJava 라이브러리들
 
