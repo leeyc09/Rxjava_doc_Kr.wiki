@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/Home)
+* [소개하기](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/Home)
 * [Getting Started](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/Getting-Started)
 * [JavaDoc](http://reactivex.io/RxJava/javadoc/rx/Observable.html)
 * [How to Use RxJava](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/How-To-Use-RxJava)
