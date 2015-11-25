@@ -1,8 +1,7 @@
 #Observable
 ReactiveX에서는 하나의 observer가 하나의 Observable을 구독(subscribe) 할 수 있습니다. 그리고 observer는 내보내는(emit) 어떤 아이템이나 아이템의 시퀀스에 반응합니다. Observable이 objects를 내보내는(emit)것을 기다리는 동안 블럭할 필요가 없기 때문에 이 패턴은 동시 연산을 용이하게 합니다.하지만 대신에 Observable가 어떤 미래에 내보내는(emit) 것을 적절하게 반응하기 위해 대기 하도록 observer 형태로 감시자(sentry)를 만들어야 합니다.
 
-이 페이지에서는 reactive pattern이 무엇이고 
-Observables와 observers가 무엇인지 (그리고 어떻게 observers가 Observables을 구독 할 수 있는지) 설명합니다. 다른 페이지에서는 다양한 Observable 연산자를 Observables와 함께 연결하여 어떻게 사용하고 behaviors 바꿀 수 있는지 보여 줍니다.이 문서는 “marble diagrams”와 함께 설명합니다. 
+이 페이지에서는 reactive pattern이 무엇이고 Observables와 observers가 무엇인지 (그리고 어떻게 observers가 Observables을 구독 할 수 있는지) 설명합니다. 다른 페이지에서는 다양한 Observable 연산자를 어떻게 Observables와 함께 연결하여 사용하고  behaviors 바꿀 수 있는지 보여 줍니다.이 문서는 “marble diagrams”와 함께 설명합니다. 
 여기에 Observables 과 Observables의 변환을 묘사하는 marble 다이어그램이 있습니다. :
 
 ![](http://reactivex.io/assets/operators/legend.png)
