@@ -1,6 +1,6 @@
 # Hello World!
 
-Java, Groovy, Clojure, Scala에서 아래와 같은 “Hello World” 예제를 구현하였습니다. create an Observable from a list of String리스트로 부터 Observable를 만들고 그리고 나서ubscribe to this Observable with a method that prints “Hello _String_!” for each string emitted by the Observable
+Java, Groovy, Clojure, Scala에서 아래와 같은 “Hello World” 예제를 구현하였습니다. 리스트로 부터 Observable를 만들고 나서ubscribe to this Observable with a method that prints “Hello _String_!” for each string emitted by the Observable
 
 You can find additional code examples in the `/src/examples` folders of each [language adaptor](https://github.com/ReactiveX/):
 
