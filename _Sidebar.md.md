@@ -5,7 +5,7 @@
 * [추가로 읽을 거리](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/Additional-Reading)
 * [Observable](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/Observable)
 * Operators [(Alphabetical List)](http://reactivex.io/documentation/operators.html#alphabetical)
- * [Async](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/Async-Operators)
+ * [Async](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/비동기-연산자들)
  * [Blocking Observable](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/Blocking-Observable-Operators)
  * [Combining](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/Combining-Observables)
  * [Conditional &amp; Boolean](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/Conditional-and-Boolean-Operators)
