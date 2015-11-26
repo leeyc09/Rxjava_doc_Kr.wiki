@@ -28,4 +28,4 @@
 * [How to Contribute](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/How-to-Contribute)
 
 * Documentation [ReactiveX.io]
- * [the-Observable](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/the-Observable-documentation-page-at-ReactiveX.io)
+ * [the-Observable](https://github.com/leeyc09/Rxjava_doc_Kr/wiki/the-Observable)
