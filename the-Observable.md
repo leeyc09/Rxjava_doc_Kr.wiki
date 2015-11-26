@@ -1,21 +1,21 @@
 #Observable
-ReactiveX에서는 하나의 observer가 하나의 Observable을 구독(subscribe) 할 수 있습니다. 그리고 observer는 내보내는(emit) 어떤 아이템이나 아이템의 시퀀스에 반응합니다. Observable이 objects를 내보내는(emit)것을 기다리는 동안 블럭할 필요가 없기 때문에 이 패턴은 동시 연산을 용이하게 합니다.하지만 대신에 Observable가 어떤 미래에 내보내는(emit) 것을 적절하게 반응하기 위해 대기 하도록 observer 형태로 감시자(sentry)를 만들어야 합니다.
+ReactiveX에서는 하나의 observer가 하나의 Observable을 구독(subscribe) 할 수 있습니다. 그리고 observer는 내보내는(emit) 어떤 아이템이나 아이템의 시퀀스에 반응합니다. Observable이 결과값을 내보내는(emit)것을 기다리는 동안 블럭할 필요가 없기 때문에 이 패턴은 동시 연산을 용이하게 합니다.하지만 대신에 Observable가 어떤 미래에 내보내는(emit) 것을 적절하게 반응하기 위해 대기 하도록 observer 형태로 감시자(sentry)를 만들어야 합니다.
 
-이 페이지에서는 reactive pattern이 무엇이고 Observables와 observers가 무엇인지 (그리고 어떻게 observers가 Observables을 구독 할 수 있는지) 설명합니다. 다른 페이지에서는 다양한 Observable 연산자를 어떻게 Observables와 함께 연결하여 사용하고  behaviors 바꿀 수 있는지 보여 줍니다.이 문서는 “marble diagrams”와 함께 설명합니다. 
+이 페이지에서는 reactive pattern이 무엇이고 Observables와 observers가 무엇인지 (그리고 어떻게 observers가 Observables을 구독 할 수 있는지) 설명합니다. 다른 페이지에서는 다양한 Observable 연산자를 어떻게 Observables와 함께 연결하여 사용하고  형태를 바꿀 수 있는지 보여 줍니다.이 문서는 "marble 다이어그램"과 함께 설명합니다. 
 여기에 Observables 과 Observables의 변환을 묘사하는 marble 다이어그램이 있습니다. :
 
 ![](http://reactivex.io/assets/operators/legend.png)
 
 같이보기
 
-Single — a specialized version of an Observable that emits only a single item
-Rx Workshop: Introduction
-Introduction to Rx: IObservable
-Mastering observables (from the Couchbase Server documentation)
-2 minute introduction to Rx by Andre Staltz (“Think of an Observable as an asynchronous immutable array.”)
-Introducing the Observable by Jafar Husain (JavaScript Video Tutorial)
-Observable object (RxJS) by Dennis Stoyanov
-Turning a callback into an Rx Observable by @afterecho
+* Single — a specialized version of an Observable that emits only a single item
+* Rx Workshop: Introduction
+* Introduction to Rx: IObservable
+* Mastering observables (from the Couchbase Server documentation)
+* 2 minute introduction to Rx by Andre Staltz (“Think of an Observable as an asynchronous immutable array.”)
+* Introducing the Observable by Jafar Husain (JavaScript Video Tutorial)
+* Observable object (RxJS) by Dennis Stoyanov
+* Turning a callback into an Rx Observable by @afterecho
 
 #Background
 많은 소프트웨어 프로그래밍 작업에서 당신은 대략 당신이 작성하는 명령이 한번에 하나씩 작성한 순서대로 실행되고 완료될 것이라고 예상하고 작성합니다. 그러나 ReactiveX에서는 observer들에 의해 많은 명령이 임의의 순서대로 병렬로 실행되고 결과 값을 늦게 저장할 수 있습니다. 메소드를 호출하기보다 데이터를 검색하고 변환하기 위한 메커니즘을 Obserable형태로 정의하고 observer를 구독시킵니다. 사전 정의된 메커니즘의 Observable이 데이터가 준비될 때마다 내보내면 저장하고 응답하기 위해 준비된 observer의 action으로 전달합니다.
