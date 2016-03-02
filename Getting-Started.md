@@ -1,8 +1,8 @@
 ## Getting Binaries
 
-You can find binaries and dependency information for Maven, Ivy, Gradle, SBT, and others at [http://search.maven.org](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22io.reactivex%22%20AND%20a%3A%22rxjava%22).
+[http://search.maven.org]에서 Maven, Ivy, Gradle, SBT 등등의 바이너리와 의존성 정보를 찾을 수 있습니다.(http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22io.reactivex%22%20AND%20a%3A%22rxjava%22).
 
-Example for Maven:
+Maven 예제:
 
 ```xml
 <dependency>
@@ -11,24 +11,24 @@ Example for Maven:
     <version>1.0.10</version>
 </dependency>
 ```
-and for Ivy:
+Ivy 예제:
 
 ```xml
 <dependency org="io.reactivex" name="rxjava" rev="1.0.10" />
 ```
 
-and for SBT:
+SBT 예제:
 
 ```scala
 libraryDependencies += "com.netflix.rxjava" % "rxjava-scala" % "1.0.10"
 ```
 
-and for Gradle:
+Gradle 예제:
 ```groovy
 compile 'io.reactivex:rxjava:1.0.10'
 ```
 
-If you need to download the jars instead of using a build system, create a Maven `pom` file like this with the desired version:
+빌드 시스템을 사용하는 대신 jar을 다운 받고자 한다면 다음과 같이 원하는 버전을 기입하여 Maven `pom` 파일을 만드세요 :
 
 ```xml
 <?xml version="1.0"?>
